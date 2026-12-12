@@ -1,7 +1,61 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "items": [
+    {
+      "id": "sudoku-2026-12-12-easy",
+      "type": "sudoku",
+      "title": "سودوکو آسان ـ 2026-12-12",
+      "publishedAt": "2026-12-12T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "easy",
+        "givens": "374000000000100743169370508852600030691703200040508100500016004407200691016030002",
+        "solution": "374852916285169743169374528852691437691743285743528169528916374437285691916437852",
+        "quality": {
+          "unique": true,
+          "givens": 43,
+          "singlesUnsolved": 0,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2026-12-12-hard",
+      "type": "sudoku",
+      "title": "سودوکو سخت ـ 2026-12-12",
+      "publishedAt": "2026-12-12T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "hard",
+        "givens": "000000207704080650060400008970008000002100000080240009250700906000000030608005070",
+        "solution": "819536247724981653365472198971658324432197865586243719253714986147869532698325471",
+        "quality": {
+          "unique": true,
+          "givens": 29,
+          "singlesUnsolved": 31,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2026-12-12-medium",
+      "type": "sudoku",
+      "title": "سودوکو متوسط ـ 2026-12-12",
+      "publishedAt": "2026-12-12T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "medium",
+        "givens": "005000004804703000160000030006508073000000400973000580308070001690214000000085600",
+        "solution": "735196824824753169169842735416528973582937416973461582358679241697214358241385697",
+        "quality": {
+          "unique": true,
+          "givens": 32,
+          "singlesUnsolved": 20,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
     {
       "id": "sudoku-2026-12-11-easy",
       "type": "sudoku",
