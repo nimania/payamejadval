@@ -3,6 +3,60 @@
   "updatedAt": "2026-12-24",
   "items": [
     {
+      "id": "sudoku-2026-12-25-easy",
+      "type": "sudoku",
+      "title": "سودوکو آسان ـ 2026-12-25",
+      "publishedAt": "2026-12-25T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "easy",
+        "givens": "026040100490700000007080940589170300002000401041263050968400003073090514100320698",
+        "solution": "826549137495731286317682945589174362632958471741263859968415723273896514154327698",
+        "quality": {
+          "unique": true,
+          "givens": 43,
+          "singlesUnsolved": 0,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2026-12-25-hard",
+      "type": "sudoku",
+      "title": "سودوکو سخت ـ 2026-12-25",
+      "publishedAt": "2026-12-25T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "hard",
+        "givens": "504030000000209804090000600300702500020005009456001008900007000000020000000610392",
+        "solution": "584136927163279854297548613319782546728465139456391278932857461641923785875614392",
+        "quality": {
+          "unique": true,
+          "givens": 29,
+          "singlesUnsolved": 32,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2026-12-25-medium",
+      "type": "sudoku",
+      "title": "سودوکو متوسط ـ 2026-12-25",
+      "publishedAt": "2026-12-25T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "medium",
+        "givens": "002008310000400000001527006800140520043750000200096030500600040089300002300000900",
+        "solution": "752968314968431275431527896896143527143752689275896431527689143689314752314275968",
+        "quality": {
+          "unique": true,
+          "givens": 32,
+          "singlesUnsolved": 28,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
       "id": "sudoku-2026-12-24-easy",
       "type": "sudoku",
       "title": "سودوکو آسان ـ 2026-12-24",
