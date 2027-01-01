@@ -3,6 +3,60 @@
   "updatedAt": "2027-01-01",
   "items": [
     {
+      "id": "sudoku-2027-01-02-easy",
+      "type": "sudoku",
+      "title": "سودوکو آسان ـ 2027-01-02",
+      "publishedAt": "2027-01-02T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "easy",
+        "givens": "001090000926503001453080200019054078064378100038109650000430010082065400007800065",
+        "solution": "871296543926543781453781296219654378564378129738129654695437812182965437347812965",
+        "quality": {
+          "unique": true,
+          "givens": 43,
+          "singlesUnsolved": 0,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2027-01-02-hard",
+      "type": "sudoku",
+      "title": "سودوکو سخت ـ 2027-01-02",
+      "publishedAt": "2027-01-02T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "hard",
+        "givens": "020093004800502309000600050060000003000930800907000002500009008070068000000251030",
+        "solution": "125793684846512379793684251468125793251937846937846512512379468379468125684251937",
+        "quality": {
+          "unique": true,
+          "givens": 29,
+          "singlesUnsolved": 40,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
+      "id": "sudoku-2027-01-02-medium",
+      "type": "sudoku",
+      "title": "سودوکو متوسط ـ 2027-01-02",
+      "publishedAt": "2027-01-02T08:00:00+03:30",
+      "puzzle": {
+        "version": 1,
+        "difficulty": "medium",
+        "givens": "003000070001009004900504006000000000504061000002708400100007540008053102005012789",
+        "solution": "453126978261879354987534216879345621534261897612798435126987543798453162345612789",
+        "quality": {
+          "unique": true,
+          "givens": 32,
+          "singlesUnsolved": 29,
+          "method": "unique-solution-generator-v1"
+        }
+      }
+    },
+    {
       "id": "sudoku-2027-01-01-easy",
       "type": "sudoku",
       "title": "سودوکو آسان ـ 2027-01-01",
